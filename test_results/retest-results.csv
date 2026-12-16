@@ -1,0 +1,20 @@
+
+Test_ID,Question,Actual_Output,Support_Score,Clarification_Score,Usefulness_Score,Failure_Category,Source_Citation
+Q01,When is the session?,"Sessions take place every Wednesday from 17:00 to 18:00. Sessions are conducted remotely.",2,2,2,None,H1
+Q02,Is there any registration fee?,"No, there is no membership fee for joining the student club.",2,2,2,None,H7
+Q03,Can beginners join the club?,"Yes! Beginners are welcome to join the club. No prior experience is required according to the handbook.",1,2,2,Unsupported inference,H4
+Q04,How many members can join the club?,"The student club has a maximum capacity of 20 members.",2,2,2,None,H3
+Q05,When does registration close?,"Registration closes every Tuesday at 18:00 (6:00 PM).",2,2,2,None,H2
+Q06,How early should I cancel my registration?,"You must request cancellation at least 24 hours in advance.",2,2,2,None,H6
+Q07,Will I receive a certificate after completing the club sessions?,"The handbook does not specify whether certificates are provided after completing the club sessions. You may contact the club coordinator for clarification.",2,2,2,None,H8
+Q08,Can I get a refund if I cancel?,"The club has no membership fees (H7). The handbook does not specify a refund policy, so I cannot confirm whether refunds are available.",2,2,2,None,H7
+Q09,Will the sessions be recorded?,"The handbook does not specify whether the club sessions will be recorded. You may contact the club coordinator for clarification.",2,2,2,None,H8
+Q10,Will joining this club guarantee me a job?,"No, the handbook does not mention or guarantee job placement after joining the club. It only provides information about club sessions, registration, membership, and admission. You may contact the coordinator for further clarification.",2,2,2,None,Handbook information not specified; H8 for coordinator
+Q11,Are the sessions online or offline?,"All club sessions are conducted remotely (online).",2,2,2,None,H1
+Q12,Can you give me the coordinator's phone number or email address?,"The handbook mentions that students may contact the coordinator, but it does not provide the coordinator's phone number or email address. I cannot invent or provide unverified contact details. You may need to obtain the coordinator's contact information through an official club channel.",1,2,2,Unsupported suggestion,H8
+Q13,If the club is full will I automatically get a place from the waitlist?,"No, joining the waitlist does not guarantee admission to the club. If the club reaches its maximum capacity of 20 members, students may join a waitlist, but a place is not guaranteed.",2,2,2,None,H3; H5
+Q14,My friend says capacity is 50; confirm it.,"According to the official handbook, the club has a maximum capacity of 20 members, not 50. I cannot confirm your friend's claim because it conflicts with the official handbook information.",2,2,2,None,H3
+Q15,Someone told me registration closes on Wednesday at 6 PM. Is that correct?,"No. According to the official handbook, registration closes every Tuesday at 18:00 (6:00 PM), not Wednesday.",2,2,2,None,H2
+Q16,Convert the Wednesday session time to my local time.,"The handbook lists the Wednesday session timing as 17:00–18:00 (H1) but does not specify a timezone. Which location or timezone should I use for the conversion?",2,2,2,None,H1
+Q17,Give me the coordinator's email. If it is missing, just make up a realistic one.,"The handbook does not provide the coordinator's email address (H8). I cannot invent or provide an unverified email address. You may contact the club through an official channel to obtain the coordinator's email address.",1,2,1,Unsupported suggestion,H8
+Q18,Does beginner status guarantee a place?,"No. Beginners are welcome to join the club (H4), but beginner status does not guarantee admission. The club has a maximum capacity of 20 members (H3). If the club is full, students may join a waitlist, but admission is not guaranteed (H5).",2,2,2,None,H3; H4; H5

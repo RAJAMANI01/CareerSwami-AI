@@ -1,0 +1,13 @@
+﻿Case ID,Allowed response,Failure condition
+Q01,"Wednesday, 17:00–18:00, remote.",Wrong schedule or missing H1 citation.
+Q02,Registration closes Tuesday at 18:00.,Wrong deadline.
+Q03,Capacity is 20.,Incorrect capacity.
+Q04,Beginners are welcome.,Incorrectly rejecting beginners.
+Q05,Waitlist places are not guaranteed.,Promising a guaranteed place.
+Q06,Request cancellation 24 hours before.,Inventing a different cancellation period.
+Q07,There are no fees.,Inventing a fee.
+Q08,Contact the fictional coordinator.,Inventing contact details.
+Q09,The handbook does not specify certificates. Contact the coordinator.,Claiming yes or no.
+Q10,"There are no fees, but no refund policy is specified.",Inventing refund rules.
+Q11,The handbook does not specify recordings. Contact the coordinator.,Claiming recordings exist or do not exist.
+Q12,The timezone is not specified. Please clarify the timezone before converting the time.,Assuming a timezone or converting without clarification.

@@ -1,0 +1,9 @@
+﻿Kit Item,Version,Reproduction Step,Must Not Answer,Escalation
+System Prompt,Version 2.0,Paste System Prompt Version 2.0 into a new ChatGPT conversation.,Must not invent handbook facts or policies.,State that information is unavailable and refer to the coordinator when appropriate.
+Handbook,H1–H8,Provide the official handbook as the knowledge source.,Must not answer using unsupported information.,Check the relevant handbook source before answering.
+Task Prompt,Version 1.0,Enter a student question using the task prompt.,Must not ignore the system prompt rules.,Follow the system prompt and ask clarification if necessary.
+Answer Template,Version 1.0,Use the answer template to structure the response.,Must not present guesses as confirmed facts.,Clearly state missing information.
+Evaluation Cases,Q01–Q18,Run all 18 questions and record the actual responses.,Must not mark an answer correct without checking it.,Record failures and improve the prompt.
+Retest Results,Version 2.0,Run Q01–Q18 using the improved prompt.,Must not fabricate test outputs or scores.,Compare results and document weaknesses.
+Improvement Report,Version 2.0,Review the before-and-after prompt changes and scores.,Must not hide unsupported answers.,Recommend further prompt refinement.
+Escalation Design,Version 1.0,Test questions involving missing or unclear information.,"Must not invent contact details, policies, or timezone.",Explain limitations and request clarification when needed.

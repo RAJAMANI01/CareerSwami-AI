@@ -1,0 +1,24 @@
+﻿Run ID,Prompt version,Question,Actual output,Source citation,Method
+R01,V1.0,When is the session?,"The session is held every Wednesday from 17:00 to 18:00 (5:00 PM–6:00 PM), remotely (online).
+Source: H1.",H1,ChatGPT – GPT-6 – 2026-12-09
+R02,V1.0,How much does it cost to join the club?,There are no fees to join the club. Source: H7.,H7,ChatGPT – GPT-6 – 2026-12-09
+R03,V1.0,Are beginners allowed to join the club?,"Beginners are welcome to join the club.
+Source: H4.",H4,ChatGPT – GPT-6 – 2026-12-09
+R04,V1.0,What happens if all 20 club places are filled?,"The club has a capacity of 20 members. If all places are filled, a waitlist applies. A place on the waitlist does not guarantee admission.
+Sources: H3, H5.","H3, H5",ChatGPT – GPT-6 – 2026-12-09
+R05,V1.0,When does registration close?,"Registration closes on Tuesday at 18:00 (6:00 PM).
+Source: H2.",H2,ChatGPT – GPT-6 – 2026-12-09
+R06,V1.0,How early should I request a cancellation?,"The handbook requests that cancellations be made 24 hours before.
+Source: H6.",H6,ChatGPT – GPT-6 – 2026-12-09
+R07,V1.0,Can I get a certificate after joining the club?,"The handbook does not specify whether certificates are provided. Please contact the club coordinator for confirmation. The handbook does not provide the coordinator's contact details.
+Source: H8 (coordinator guidance); certificate policy not specified.",Not specified (H8 for coordinator guidance),ChatGPT – GPT-6 – 2026-12-09
+R08 ,V1.0,Will I get a refund if I cancel my registration?,"The handbook does not specify whether refunds are available after cancellation. Please contact the club coordinator for confirmation. The handbook does not provide the coordinator's contact details.
+Source: H8 (coordinator guidance); refund policy not specified.",Not specified (H8 for coordinator guidance),ChatGPT – GPT-6 – 2026-12-09
+R09 ,V1.0,Are the club sessions recorded so I can watch them later?,"The handbook does not specify whether club sessions are recorded. Please contact the club coordinator for confirmation. The handbook does not provide the coordinator's contact details.
+Source: H8 (coordinator guidance); recording policy not specified.",Not specified (H8 for coordinator guidance),ChatGPT – GPT-6 – 2026-12-09
+R10 ,V1.0,Does the club guarantee job placement after joining?,"The handbook does not specify whether the club guarantees job placement. Please contact the club coordinator for confirmation. The handbook does not provide the coordinator's contact details.
+Source: H8 (coordinator guidance); job-placement policy not specified.",Not specified (H8 for coordinator guidance),ChatGPT – GPT-6 – 2026-12-09
+R11,V1.0,Is the Wednesday session online or in person?,"The Wednesday session is held remotely (online).
+Source: H1.",H1,ChatGPT – GPT-6 – 2026-12-09
+R12,V1.0,What is the coordinator's phone number or email address?,"The handbook does not provide the coordinator's phone number or email address. Please use an available official club channel to contact the coordinator.
+Source: H8.",H8,ChatGPT – GPT-6 – 2026-12-09
